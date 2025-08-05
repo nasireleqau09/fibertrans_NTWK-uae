@@ -1,0 +1,86 @@
+from pathlib import Path
+
+# Create a basic HTML content for the Fibertrans UAE online store homepage
+html_content = """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibertrans UAE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #0a2f5c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #0a2f5c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .product {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            background: white;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Fibertrans UAE</h1>
+        <p>Your trusted source for fiber optics and telecom accessories</p>
+    </header>
+
+    <section>
+        <h2>Featured Products</h2>
+        <div class="product">
+            <h3>ODF Rack with Spooler</h3>
+            <p>Premium quality rack for fiber management</p>
+            <strong>Price: AED 1450</strong>
+        </div>
+        <div class="product">
+            <h3>ODF Couplers</h3>
+            <p>Available in bulk – 4 AED per piece</p>
+            <strong>Price: AED 4</strong>
+        </div>
+        <div class="product">
+            <h3>Fiber Patch Cords</h3>
+            <p>High performance, multiple types available</p>
+            <strong>Price: Starting from AED 8</strong>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Fibertrans UAE. All rights reserved.
+    </footer>
+</body>
+</html>
+"""
+
+# Define the file path
+file_path = Path("/mnt/data/Fibertrans_UAE_index.html")
+
+# Save the HTML content to file
+file_path.write_text(html_content)
+
+file_path.name
+Result
+'Fibertrans_UAE_index.html'
